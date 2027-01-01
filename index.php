@@ -1,22 +1,22 @@
+<?php
+require __DIR__ . '/includes/app.php';
+
+$pageTitle = 'Boş sahifa';
+$active = 'home';
+$latest = array_slice(projects_sorted(), 0, 3);
+?>
 <!doctype html>
 <html lang="uz">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio · Iqbolshoh | Bosh sahifa</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    <link rel="stylesheet" href="./assets/style.css">
+  <?php include __DIR__ . '/components/head.php' ?>
 </head>
 
 <body class="antialiased text-gray-800">
   <div class="min-h-screen flex flex-col">
 
     <!-- Header -->
-    <?php include './components/header.php' ?>
+    <?php include __DIR__ . '/components/header.php' ?>
 
     <!-- Main Content -->
     <main class="flex-grow">
@@ -33,12 +33,12 @@
             <h1
               class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
               Salom, men <span class="text-indigo-600">Iqbolshoh</span> <br />
-              ijodiy dasturchiman
+              ijodiy dasturçiman
             </h1>
             <p class="mt-5 text-lg text-gray-600 max-w-xl">
               Zamonaviy veb-interfeyslar, toza kod va foydalanuvchi
               tajribasiga e'tibor qarataman. React, Tailwind CSS va Node.js
-              bilan ishlayman.
+              bilan işlayman.
             </p>
             <div
               class="mt-7 flex flex-wrap gap-4 justify-center md:justify-start">
@@ -48,9 +48,9 @@
                 Loyihalarim <i class="fas fa-arrow-right ml-2 text-sm"></i>
               </a>
               <a
-                href="mailto:Iqbolshoh@example.com"
+                href="<?= e(CONTACTS['email']['link']) ?>"
                 class="inline-flex items-center border border-gray-300 text-gray-800 px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition">
-                <i class="far fa-envelope mr-2"></i> Bog'lanish
+                <i class="far fa-envelope mr-2"></i> Boğlaniş
               </a>
             </div>
           </div>
@@ -123,10 +123,28 @@
           </div>
         </div>
       </section>
+      <!-- Latest projects -->
+      <?php if ($latest !== []) : ?>
+        <section class="py-16 bg-white border-t border-gray-100">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-end justify-between gap-4 mb-10">
+              <h2 class="text-2xl md:text-3xl font-bold text-gray-900">Söngi loyihalar</h2>
+              <a href="project.php" class="text-indigo-600 font-medium text-sm hover:underline whitespace-nowrap">
+                Barçasi <i class="fas fa-arrow-right ml-1 text-xs"></i>
+              </a>
+            </div>
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+              <?php foreach ($latest as $p) : ?>
+                <?php include __DIR__ . '/components/project-card.php' ?>
+              <?php endforeach ?>
+            </div>
+          </div>
+        </section>
+      <?php endif ?>
     </main>
 
     <!-- Footer -->
-    <?php include './components/footer.php' ?>
+    <?php include __DIR__ . '/components/footer.php' ?>
 
   </div>
 </body>

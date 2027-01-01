@@ -1,0 +1,4 @@
+# Keep secrets and runtime files out of the web root (Apache).
+<FilesMatch "^(config\.php|config\.example\.php|login-throttle\.json)$">
+    Require all denied
+</FilesMatch>

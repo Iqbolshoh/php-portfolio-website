@@ -1,34 +1,46 @@
 [
   {
     "id": 1,
-    "title": "Online Do'kon",
-    "description": "React, Node.js, Stripe to'lov tizimi bilan to'liq e-commerce platforma.",
+    "title": "Online Dökon",
+    "description": "React, Node.js, Stripe tölov tizimi bilan töliq e-commerce platforma.",
     "icon": "fas fa-shopping-cart",
     "gradient": "from-indigo-400 to-purple-500",
     "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop",
-    "tags": ["React", "Tailwind", "MongoDB"],
+    "tags": [
+      "React",
+      "Tailwind",
+      "MongoDB"
+    ],
     "year": 2026,
     "link": "https://online-shop-demo.vercel.app"
   },
   {
     "id": 2,
-    "title": "TaskFlow boshqaruv",
-    "description": "Kanban uslubidagi loyiha boshqarish vositasi, real vaqt yangilanishi.",
+    "title": "TaskFlow boşqaruv",
+    "description": "Kanban uslubidagi loyiha boşqariş vositasi, real vaqt yangilanişi.",
     "icon": "fas fa-tasks",
     "gradient": "from-emerald-400 to-teal-500",
     "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
-    "tags": ["Next.js", "Tailwind", "Firebase"],
+    "tags": [
+      "Next.js",
+      "Tailwind",
+      "Firebase"
+    ],
     "year": 2026,
     "link": "https://taskflow-app.netlify.app"
   },
   {
     "id": 3,
     "title": "Blog platformasi",
-    "description": "MDX qo'llab-quvvatlaydigan statik blog, SEO optimallashtirilgan.",
+    "description": "MDX qöllab-quvvatlaydigan statik blog, SEO optimallaştirilgan.",
     "icon": "fas fa-newspaper",
     "gradient": "from-amber-400 to-orange-500",
     "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&h=400&fit=crop",
-    "tags": ["Gatsby", "Tailwind", "GraphQL"],
+    "tags": [
+      "Gatsby",
+      "Tailwind",
+      "GraphQL"
+    ],
     "year": 2024,
     "link": "https://tech-blog-gatsby.netlify.app"
   },
@@ -39,18 +51,25 @@
     "icon": "fas fa-chart-line",
     "gradient": "from-rose-400 to-pink-500",
     "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-    "tags": ["Vue", "D3.js", "Tailwind"],
+    "tags": [
+      "Vue",
+      "D3.js",
+      "Tailwind"
+    ],
     "year": 2024,
     "link": "https://analytics-dashboard-demo.vercel.app"
   },
   {
     "id": 5,
     "title": "FitTrack mobil ilova",
-    "description": "React Native bilan yaratilgan sog'liqni saqlash trekeri.",
+    "description": "React Native bilan yaratilgan soğliqni saqlaş trekeri.",
     "icon": "fas fa-mobile-alt",
     "gradient": "from-sky-400 to-blue-600",
     "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&h=400&fit=crop",
-    "tags": ["React Native", "Tailwind"],
+    "tags": [
+      "React Native",
+      "Tailwind"
+    ],
     "year": 2023,
     "link": "https://fittrack-app.netlify.app"
   },
@@ -61,51 +80,70 @@
     "icon": "fas fa-cloud-sun",
     "gradient": "from-violet-400 to-purple-700",
     "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=600&h=400&fit=crop",
-    "tags": ["JavaScript", "Tailwind"],
+    "tags": [
+      "JavaScript",
+      "Tailwind"
+    ],
     "year": 2023,
     "link": "https://weather-app-js.netlify.app"
   },
   {
     "id": 7,
     "title": "Restoran bron tizimi",
-    "description": "Mijozlar uchun onlayn stol band qilish va menyu ko'rish imkoniyati.",
+    "description": "Mijozlar uçun onlayn stol band qiliş va menyu köriş imkoniyati.",
     "icon": "fas fa-utensils",
     "gradient": "from-red-400 to-rose-600",
     "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop",
-    "tags": ["Laravel", "Vue.js", "Tailwind", "MySQL"],
+    "tags": [
+      "Laravel",
+      "Vue.js",
+      "Tailwind",
+      "MySQL"
+    ],
     "year": 2025,
     "link": "https://restaurant-booking.herokuapp.com"
   },
   {
     "id": 8,
     "title": "Online kurs platformasi",
-    "description": "Video darsliklar, testlar va sertifikatlar bilan to'liq LMS tizimi.",
+    "description": "Video darsliklar, testlar va sertifikatlar bilan töliq LMS tizimi.",
     "icon": "fas fa-graduation-cap",
     "gradient": "from-cyan-400 to-blue-600",
     "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop",
-    "tags": ["React", "PostgreSQL"],
+    "tags": [
+      "React",
+      "PostgreSQL"
+    ],
     "year": 2025,
     "link": "https://online-courses-platform.vercel.app"
   },
   {
     "id": 9,
-    "title": "Chat ilovasi",
+    "title": "Çat ilovasi",
     "description": "WebSocket asosida yaratilgan real vaqt messenjer, guruhli suhbatlar.",
     "icon": "fas fa-comments",
     "gradient": "from-green-400 to-emerald-600",
     "image": "https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=600&h=400&fit=crop",
-    "tags": ["Socket.io", "Express", "React"],
+    "tags": [
+      "Socket.io",
+      "Express",
+      "React"
+    ],
     "year": 2024,
     "link": "https://realtime-chat-app.onrender.com"
   },
   {
     "id": 10,
     "title": "Portfolio generator",
-    "description": "JSON ma'lumotlardan avtomatik professional portfolio sayt yaratuvchi vosita.",
+    "description": "JSON ma'lumotlardan avtomatik professional portfolio sayt yaratuvçi vosita.",
     "icon": "fas fa-folder-open",
     "gradient": "from-orange-400 to-red-500",
     "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&h=400&fit=crop",
-    "tags": ["Next.js", "Tailwind", "Vercel"],
+    "tags": [
+      "Next.js",
+      "Tailwind",
+      "Vercel"
+    ],
     "year": 2026,
     "link": "https://portfolio-generator-tool.vercel.app"
   }
